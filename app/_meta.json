@@ -1,0 +1,38 @@
+{
+  "index": {
+    "title": "x402 Facilitator Docs"
+  },
+  "overview": {
+    "title": "Overview"
+  },
+  "quick-start": {
+    "title": "Quick Start"
+  },
+  "deployment": {
+    "title": "Deployment (Vercel)"
+  },
+  "how-x402-works": {
+    "title": "How x402 Works"
+  },
+  "api-reference": {
+    "title": "API Reference"
+  },
+  "configuration": {
+    "title": "Configuration"
+  },
+  "nextjs-integration": {
+    "title": "Next.js Integration"
+  },
+  "security": {
+    "title": "Security Considerations"
+  },
+  "supported": {
+    "title": "Supported Schemes and Networks"
+  },
+  "project-spec": {
+    "title": "Project Spec and Team Structure"
+  },
+  "glossary": {
+    "title": "Glossary"
+  }
+}
